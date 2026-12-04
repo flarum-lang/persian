@@ -16,6 +16,8 @@ validation:
   boolean: 'فیلد :attribute فقط باید صحیح یا غلط باشد.'
   distinct: 'فیلد :attribute تکراری است.'
   exists: ':attribute انتخاب شده، معتبر نیست.'
+  file_too_large: ':attribute بسیار طولانی است.'
+  file_upload_failed: 'خطا در آپلود :attribute.'
   filled: 'فیلد :attribute الزامی است.'
   in: ':attribute انتخاب شده، معتبر نیست.'
   not_in: ':attribute انتخاب شده، معتبر نیست.'
