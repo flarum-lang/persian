@@ -86,6 +86,9 @@ core:
       forum_title_heading: 'عنوان انجمن'
       home_page_heading: 'صفحهٔ اصلی'
       home_page_text: 'صفحه‌ای را انتخاب کنید که کاربران هنگام بازدید از انجمن شما، ابتدا می‌بینند.'
+      sections:
+        language:
+          label: زبان
       show_language_selector_label: 'نمایش انتخابگر زبان'
       slug_driver_heading: 'درایور اسلاگ : {model}'
       slug_driver_options:
