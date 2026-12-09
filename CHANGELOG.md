@@ -7,6 +7,7 @@ CHANGELOG
 
 **General changes**:
 
+* Updated Flarum core translations (1 added).
 * Updated validation translations (2 added).
 
 
