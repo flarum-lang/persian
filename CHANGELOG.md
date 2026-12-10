@@ -7,8 +7,13 @@ CHANGELOG
 
 **General changes**:
 
-* Updated Flarum core translations (3 added).
+* Updated Flarum core translations (4 added).
 * Updated validation translations (2 added).
+
+
+**Added support for new extensions**:
+
+* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (15% complete)
 
 
 **Updated translations for extensions**:
