@@ -681,6 +681,7 @@ core:
       next_button: 'صفحه بعد'
       page_counter: 'صفحه {current} از {total}'
     search:
+      no_search_text: 'شما هنوز هیچ چیزی را جستجو نکرده‌اید.'
       options_heading: 'گزینه‌های جستجو'
       placeholder: جستجو...
       preview_heading: 'پیش‌نمایش جستجو'
