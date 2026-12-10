@@ -89,6 +89,10 @@ core:
       sections:
         language:
           label: زبان
+        members:
+          label: کاربران
+        urls:
+          label: پیوندها
       show_language_selector_label: 'نمایش انتخابگر زبان'
       slug_driver_heading: 'درایور اسلاگ : {model}'
       slug_driver_options:

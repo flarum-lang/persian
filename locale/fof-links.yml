@@ -18,3 +18,5 @@ fof-links:
       links: '=> fof-links.ref.links'
     settings:
       heading: تنظیمات
+  ref:
+    links: پیوندها
