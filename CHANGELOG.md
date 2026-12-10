@@ -7,8 +7,13 @@ CHANGELOG
 
 **General changes**:
 
-* Updated Flarum core translations (1 added).
+* Updated Flarum core translations (3 added).
 * Updated validation translations (2 added).
+
+
+**Updated translations for extensions**:
+
+* [`fof/links`](https://github.com/FriendsOfFlarum/links) (1 added, 20% complete)
 
 
 All changes: [2.0.8...2.0.9](https://github.com/flarum-lang/persian/compare/2.0.8...2.0.9).
