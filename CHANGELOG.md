@@ -2,6 +2,28 @@ CHANGELOG
 =========
 
 
+2.0.9 (2026-12-12)
+------------------
+
+**General changes**:
+
+* Updated Flarum core translations (4 added).
+* Updated validation translations (2 added).
+
+
+**Added support for new extensions**:
+
+* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (15% complete)
+
+
+**Updated translations for extensions**:
+
+* [`fof/links`](https://github.com/FriendsOfFlarum/links) (1 added, 20% complete)
+
+
+All changes: [2.0.8...2.0.9](https://github.com/flarum-lang/persian/compare/2.0.8...2.0.9).
+
+
 2.0.8 (2026-11-24)
 ------------------
 
