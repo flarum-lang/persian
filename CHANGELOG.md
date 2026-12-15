@@ -2,6 +2,18 @@ CHANGELOG
 =========
 
 
+2.0.10 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (66% complete)
+* [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (33% complete)
+
+
+All changes: [2.0.9...2.0.10](https://github.com/flarum-lang/persian/compare/2.0.9...2.0.10).
+
+
 2.0.9 (2026-12-12)
 ------------------
 
