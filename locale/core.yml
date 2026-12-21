@@ -117,7 +117,7 @@ core:
       description: 'انجمن شما در یک نگاه.'
       info_button: 'اطلاعات سامانه'
       info_modal:
-        copy_button: 'رونوشت به...'
+        copy_button: 'رونوشت به...کپی به کلیپ‌بورد'
         copy_error: 'رونوشت شکست خورد'
         copy_success: 'اطلاعات سامانه رونوشت شد'
         title: 'اطلاعات سامانه'
