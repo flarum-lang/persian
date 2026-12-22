@@ -12,6 +12,7 @@ CHANGELOG
 
 **Added support for new extensions**:
 
+* [`datlechin/flarum-pronouns`](https://github.com/datlechin/flarum-pronouns) (8% complete)
 * [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (66% complete)
 * [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (33% complete)
 * [`kbexit/birdseye`](https://linkrobins.com/Karl/flarum-birdseye.git) (1% complete)
