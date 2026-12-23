@@ -2,6 +2,36 @@ CHANGELOG
 =========
 
 
+2.0.10 (2026-12-23)
+-------------------
+
+**General changes**:
+
+* Updated Flarum core translations (1 changed).
+
+
+**Added support for new extensions**:
+
+* [`datlechin/flarum-pronouns`](https://github.com/datlechin/flarum-pronouns) (8% complete)
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (66% complete)
+* [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (33% complete)
+* [`kbexit/birdseye`](https://linkrobins.com/Karl/flarum-birdseye.git) (1% complete)
+* [`kbexit/clipboard`](https://linkrobins.com/Karl/flarum-clipboard.git) (5% complete)
+* [`kbexit/op`](https://linkrobins.com/Karl/flarum-op.git) (100% complete)
+* [`kbexit/referral`](https://linkrobins.com/Karl/flarum-referral.git) (3% complete)
+* [`kbexit/shoutbox`](https://linkrobins.com/Karl/flarum-shoutbox.git) (2% complete)
+* [`kbexit/support`](https://linkrobins.com/Karl/flarum-support.git) (2% complete)
+* [`kbexit/wiki`](https://linkrobins.com/Karl/flarum-wiki.git) (5% complete)
+
+
+**Updated translations for extensions**:
+
+* [`fof/categories`](https://github.com/FriendsOfFlarum/categories) (8 changed, 100% complete)
+
+
+All changes: [2.0.9...2.0.10](https://github.com/flarum-lang/persian/compare/2.0.9...2.0.10).
+
+
 2.0.9 (2026-12-12)
 ------------------
 
